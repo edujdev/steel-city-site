@@ -640,6 +640,17 @@ details p {
   font-size: 0.85rem;
 }
 
+.demo-consent {
+  margin-top: 1.2rem;
+  font-size: 0.9rem;
+  color: #cfc7b6;
+  max-width: 40rem;
+}
+
+.demo-consent a {
+  color: var(--gold-soft);
+}
+
 .cta {
   background: #101010;
   color: var(--white);
